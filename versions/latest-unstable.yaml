@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-11-18T15:09:53.862626+00:00
+# Last updated: 2026-11-24T17:00:18.381166+00:00
 
 platform_version: latest-unstable
 linto:
@@ -16,13 +16,13 @@ linto:
     image: lintoai/studio-api
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:107dc4a7181bf49bdb540652288a0a8cff36fe2a165b8b652a4e12ca7d9894c3
+    digest: sha256:28153127c8b47af169940f5c3ceeaacc364ec981e47abe14ca5bb3f9e976d8e2
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
   studio-frontend:
     image: lintoai/studio-frontend
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:923f7f674767efdb854abe0d4ba7221a3246da9fef81a75426a38fdb8e2935e5
+    digest: sha256:ff434eb9a0f129b1e89bc4c7a3789d6409acc1bdcf84ae4a03655b230b065c0a
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
   linto-api-gateway:
     image: lintoai/linto-api-gateway
@@ -40,7 +40,7 @@ linto:
     image: lintoai/linto-stt-whisper
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:582655078486d077eb001555b5deb4a47d8b4d715c1a41aced356a766eb50d49
+    digest: sha256:60f3a87016fc044d80c76da20b9bf6998c2d35b2442bf559c774af052f095d0e
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-diarization-pyannote:
     image: lintoai/linto-diarization-pyannote
@@ -58,13 +58,13 @@ linto:
     image: lintoai/linto-stt-kaldi
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:fc9dce8b9fce5beca6f5eefadf0f8f6599dc99c8c154ba505164800f64891d2b
+    digest: sha256:c41305e17382f9a3af2cd73c0d2b96c3d4825e73e2cef83bca1f17a29b3f1e7a
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-stt-nemo:
     image: lintoai/linto-stt-nemo
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:779b27b3f8054a6f936aaba1b93cfb8c999eda83a2aa798ed89dd712ce4b0dcd
+    digest: sha256:580c0cc1bdad0b703a78e3545f7c5d963b0eaf74801e978c266fa2ada8500a42
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   kyutai-moshi-stt-server-cuda:
     image: lintoai/kyutai-moshi-stt-server-cuda
@@ -136,11 +136,11 @@ databases:
   stt-redis:
     image: redis/redis-stack-server
     tag: latest
-    digest: sha256:39adcbb083b240642cd5738a75c4959c0393ef2a40fa545f2e1c7b55798eeda4
+    digest: sha256:75cb09fe427163df4ba306b8d9668ac6af75555d88e3145171bb0324a57b00c1
   live-postgres:
     image: postgres
     tag: 15-alpine
-    digest: sha256:675e329d71b3d00534e50356ad068fa95d7bdd9c68f498f17a016ae19990d85e
+    digest: sha256:36dd0a523ce9ab5d4be69d79c116bbfe3af83ed1f708233d491d2884ca7d8a02
   live-mosquitto:
     image: eclipse-mosquitto
     tag: '2'
