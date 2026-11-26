@@ -24,6 +24,10 @@ linto:
     repo: https://github.com/linto-ai/linto-studio
     digest: sha256:ff434eb9a0f129b1e89bc4c7a3789d6409acc1bdcf84ae4a03655b230b065c0a
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
+  studio-tasks:
+    image: lintoai/studio-tasks
+    tag: latest-unstable
+    repo: https://github.com/linto-ai/linto-studio
   linto-api-gateway:
     image: lintoai/linto-api-gateway
     tag: latest-unstable

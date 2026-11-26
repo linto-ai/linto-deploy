@@ -126,6 +126,24 @@ studioFrontend:
     # "cloud" shows the SaaS UI (set with studioApi.saas.enabled), empty otherwise
     VUE_APP_MODE: ""
 
+# Scheduled calls to studio-api (deletion of expired media). Runs sign in with
+# the super administrator account of the studio secret, unless apiKey is set.
+studioTasks:
+  enabled: false
+  schedule: "0 * * * *"
+  image:
+    repository: lintoai/studio-tasks
+    pullPolicy: IfNotPresent
+  # Platform API key with the system administrator role (optional)
+  apiKey: ""
+  resources:
+    limits:
+      cpu: 200m
+      memory: 128Mi
+    requests:
+      cpu: 10m
+      memory: 32Mi
+
 # MongoDB
 mongodb:
   enabled: true

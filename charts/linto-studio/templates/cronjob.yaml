@@ -1,0 +1,55 @@
+{{- if .Values.studioTasks.enabled }}
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: {{ include "linto-studio.fullname" . }}-tasks
+  labels:
+    {{- include "linto-studio.labels" . | nindent 4 }}
+    app.kubernetes.io/component: tasks
+spec:
+  schedule: {{ .Values.studioTasks.schedule | quote }}
+  # A long run is not joined by the next one
+  concurrencyPolicy: Forbid
+  startingDeadlineSeconds: 300
+  successfulJobsHistoryLimit: 1
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      # A run that never starts or never ends must not hold the next ones
+      activeDeadlineSeconds: 900
+      template:
+        metadata:
+          labels:
+            {{- include "linto-studio.selectorLabels" . | nindent 12 }}
+            app.kubernetes.io/component: tasks
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: tasks
+              image: "{{ .Values.studioTasks.image.repository }}:{{ .Values.studioTasks.image.tag | default (include "linto-studio.imageTag" .) }}"
+              imagePullPolicy: {{ include "linto-studio.imagePullPolicy" (dict "tag" .Values.studioTasks.image.tag "ctx" .) }}
+              env:
+                - name: STUDIO_API_URL
+                  value: "http://{{ include "linto-studio.fullname" . }}-api:{{ .Values.studioApi.service.port }}"
+                {{- if .Values.studioTasks.apiKey }}
+                - name: STUDIO_API_KEY
+                  valueFrom:
+                    secretKeyRef:
+                      name: {{ include "linto-studio.fullname" . }}-secrets
+                      key: tasks-api-key
+                {{- else }}
+                - name: SUPER_ADMIN_EMAIL
+                  valueFrom:
+                    secretKeyRef:
+                      name: {{ include "linto-studio.fullname" . }}-secrets
+                      key: admin-email
+                - name: SUPER_ADMIN_PWD
+                  valueFrom:
+                    secretKeyRef:
+                      name: {{ include "linto-studio.fullname" . }}-secrets
+                      key: admin-password
+                {{- end }}
+              resources:
+                {{- toYaml .Values.studioTasks.resources | nindent 16 }}
+{{- end }}

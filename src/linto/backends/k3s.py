@@ -1137,6 +1137,16 @@ def generate_studio_values(profile: ProfileConfig) -> dict[str, Any]:
     if "secrets" not in values["studioApi"]:
         values["studioApi"]["secrets"] = {}
 
+    # Scheduled tasks CronJob (the chart defaults to off)
+    if profile.studio_tasks_enabled:
+        values["studioTasks"] = {
+            "enabled": True,
+            "schedule": profile.studio_tasks_schedule,
+            "image": image_values(profile, "studio-tasks"),
+        }
+        if profile.studio_tasks_api_key:
+            values["studioTasks"]["apiKey"] = profile.studio_tasks_api_key
+
     # Vue 3 collaborative editor: load the EditorHandler component in studio-api and
     # expose a dedicated /ws/editor ingress to the API (the chart defaults to off).
     if profile.collaborative_editor_enabled:

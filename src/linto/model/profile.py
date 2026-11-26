@@ -106,6 +106,11 @@ class ProfileConfig(BaseModel):
     studio_enabled: bool = Field(default=True)
     studio_api_replicas: int = Field(default=4, ge=1)
     studio_frontend_env: dict[str, str] = Field(default_factory=dict)
+    # CronJob running studio-tasks (deletion of expired media). Runs use the API key
+    # (system administrator) or, without one, the super administrator account.
+    studio_tasks_enabled: bool = Field(default=False)
+    studio_tasks_schedule: str = Field(default="0 * * * *")
+    studio_tasks_api_key: str | None = Field(default=None)
     # Vue 3 collaborative editor (Hocuspocus). Loads the EditorHandler component in
     # studio-api + a dedicated /ws/editor ingress to the API. Off by default; only
     # turn on with a studio image that ships @hocuspocus/server (e.g. staging/vue3).

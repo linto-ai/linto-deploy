@@ -12,6 +12,10 @@ linto:
     repo: https://github.com/linto-ai/linto-studio
     digest: sha256:3cd19cb5fa0fb0469b0a72feca56318ac5cf89bf3b7f5929d59bf64ab027fe72
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
+  studio-tasks:
+    image: lintoai/studio-tasks
+    tag: latest
+    repo: https://github.com/linto-ai/linto-studio
   linto-api-gateway:
     image: lintoai/linto-api-gateway
     tag: 0.1.2
