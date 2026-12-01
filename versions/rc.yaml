@@ -105,6 +105,10 @@ linto:
     repo: https://github.com/linto-ai/linto-studio-plugins
     digest: sha256:9c72466fc6dea892dff33ad00f9f7641c10c46177a63a50f620fbd1a3861aa10
     commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
+  studio-plugins-visio-botservice:
+    image: lintoai/studio-plugins-visio-botservice
+    tag: latest
+    repo: https://github.com/linto-ai/linto-studio-plugins
 databases:
   studio-mongo:
     image: mongo
