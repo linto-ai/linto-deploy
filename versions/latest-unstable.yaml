@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-11-24T17:00:18.381166+00:00
+# Last updated: 2026-11-30T18:27:20.561153+00:00
 
 platform_version: latest-unstable
 linto:
@@ -16,13 +16,13 @@ linto:
     image: lintoai/studio-api
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:28153127c8b47af169940f5c3ceeaacc364ec981e47abe14ca5bb3f9e976d8e2
+    digest: sha256:463e81c06c52c86187f7b4e6cdc0bd7d988ecf36bbc6a7120fd224f33827377b
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
   studio-frontend:
     image: lintoai/studio-frontend
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:ff434eb9a0f129b1e89bc4c7a3789d6409acc1bdcf84ae4a03655b230b065c0a
+    digest: sha256:df589b50cce08c57bd4802b3e0bae536e8be36879164f88f53e43ddb3a73f767
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
   studio-tasks:
     image: lintoai/studio-tasks
@@ -38,13 +38,13 @@ linto:
     image: lintoai/linto-transcription-service
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:3601bea3f40171eef6ae667f94821c9e87b38ae1b311798f18a6a2b19fd73104
+    digest: sha256:d884af5f0f89a6b14abf4d4fe9af83e5aa7b80529a4c138183685c21aa529ad5
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-stt-whisper:
     image: lintoai/linto-stt-whisper
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:60f3a87016fc044d80c76da20b9bf6998c2d35b2442bf559c774af052f095d0e
+    digest: sha256:3db0e3b1b5bc88b68b5aa1fbb973ab06e33414b6a4b3917ced6e057688449175
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-diarization-pyannote:
     image: lintoai/linto-diarization-pyannote
@@ -62,13 +62,13 @@ linto:
     image: lintoai/linto-stt-kaldi
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:c41305e17382f9a3af2cd73c0d2b96c3d4825e73e2cef83bca1f17a29b3f1e7a
+    digest: sha256:60d0e08d13c7694a39bcfbcee9cdff8a91ba524c2abdf13ff6350a2a8858e768
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-stt-nemo:
     image: lintoai/linto-stt-nemo
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:580c0cc1bdad0b703a78e3545f7c5d963b0eaf74801e978c266fa2ada8500a42
+    digest: sha256:9456c34ebf2df4d5762b4a30a1d186067de740db8efe5d260409e615f8bd17bd
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   kyutai-moshi-stt-server-cuda:
     image: lintoai/kyutai-moshi-stt-server-cuda
@@ -140,7 +140,7 @@ databases:
   stt-redis:
     image: redis/redis-stack-server
     tag: latest
-    digest: sha256:75cb09fe427163df4ba306b8d9668ac6af75555d88e3145171bb0324a57b00c1
+    digest: sha256:39adcbb083b240642cd5738a75c4959c0393ef2a40fa545f2e1c7b55798eeda4
   live-postgres:
     image: postgres
     tag: 15-alpine
