@@ -68,8 +68,10 @@ linto:
     commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-stt-hf:
     image: lintoai/linto-stt-hf
-    tag: latest
+    tag: 2.2.0
     repo: https://github.com/linto-ai/linto-stt
+    digest: sha256:de145fddf72d4370b85952e58279774bed1a2c77709af38bb8358083ae6efce5
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-stt-kaldi-recasepunc:
     image: lintoai/linto-stt-kaldi-recasepunc
     tag: latest
