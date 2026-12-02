@@ -44,8 +44,10 @@ linto:
     commit: 5019324601ffbfb86347f0087f353334b8a4efaf
   linto-diarization-nemotron:
     image: lintoai/linto-diarization-nemotron
-    tag: latest
+    tag: 1.1.0
     repo: https://github.com/linto-ai/linto-diarization
+    digest: sha256:3713a2f8fff202856dc274f0823bdc38951090aba98ab28122891bd273aa0b74
+    commit: 5019324601ffbfb86347f0087f353334b8a4efaf
   linto-diarization-simple:
     image: lintoai/linto-diarization-simple
     tag: 2.1.1
