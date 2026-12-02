@@ -11,7 +11,7 @@ linto:
     tag: 1.9.0
     repo: https://github.com/linto-ai/linto-studio
     digest: sha256:0357dfa9b58a3248f5ac573e7ebe6e4c01da638c4d6cd9d54d46e03a220c2f2c
-    commit: 767de3a692945515b2c1d3a64762c9e28eca7108
+    commit: 21d6f2f992c18abe21d3fdf6e6881c3ad53ab5c9
   studio-tasks:
     image: lintoai/studio-tasks
     tag: 1.9.0
