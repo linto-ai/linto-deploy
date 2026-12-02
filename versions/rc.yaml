@@ -87,10 +87,10 @@ linto:
     commit: 6940a4851a0a1af5834e086041609ed3cdf1f633
   llm-gateway-frontend:
     image: lintoai/llm-gateway-frontend
-    tag: 2.7.1
+    tag: 2.7.2
     repo: https://github.com/linto-ai/llm-gateway
-    digest: sha256:dc383f316fbafa6d4ed1aee9bf127fa325e4a61fad6ef05c35263fcb6f1e75b6
-    commit: bf155926ecd8b8ade48ace5bbf7288aaaea2eab5
+    digest: sha256:b85f20f612274e46d4a16059bcb859f712b241a4856a50f50a81ec0d0ca5c3b3
+    commit: 6940a4851a0a1af5834e086041609ed3cdf1f633
   studio-plugins-migration:
     image: lintoai/studio-plugins-migration
     tag: 1.6.0
