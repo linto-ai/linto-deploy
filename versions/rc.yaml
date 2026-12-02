@@ -26,10 +26,10 @@ linto:
     commit: 9be4860932a656f00ad63a8f5c3291928a9292d6
   linto-transcription-service:
     image: lintoai/linto-transcription-service
-    tag: 1.5.0
+    tag: 1.7.0
     repo: https://github.com/linto-ai/linto-transcription-service
-    digest: sha256:2c2670d4e58fbcaa9f6baf2437b4f3a62ff25e54e04c1b26279045a1a391d800
-    commit: 7e53b43ebe71e21c06dfe1abf41cff749feca690
+    digest: sha256:d884af5f0f89a6b14abf4d4fe9af83e5aa7b80529a4c138183685c21aa529ad5
+    commit: 5d95e6c76b4f5f8df667725e42a4930abe4323e8
   linto-stt-whisper:
     image: lintoai/linto-stt-whisper
     tag: 2.1.1
