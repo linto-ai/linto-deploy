@@ -520,8 +520,21 @@ spec:
               value: cuda
             - name: VAD
               value: "true"
+          {{- if .Values.global.storage.files.hostPath }}
+          # Same cache as the linto-stt whisper workers: the model is downloaded once
+          volumeMounts:
+            - name: models-cache
+              mountPath: /var/www/.cache
+          {{- end }}
           resources:
             {{- toYaml .Values.streamingStt.whisper.resources | nindent 12 }}
+      {{- if .Values.global.storage.files.hostPath }}
+      volumes:
+        - name: models-cache
+          hostPath:
+            path: {{ .Values.global.storage.files.hostPath }}/models-cache
+            type: DirectoryOrCreate
+      {{- end }}
 {{- end }}
 ---
 {{- if .Values.streamingStt.nemo_tdt_v3.enabled }}
