@@ -62,10 +62,10 @@ linto:
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-stt-nemo:
     image: lintoai/linto-stt-nemo
-    tag: 2.1.1
+    tag: 2.2.0
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:f99b590794df13347c473fe3ac63e2cff0368213cefa4f012a32814667b51ceb
-    commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
+    digest: sha256:9456c34ebf2df4d5762b4a30a1d186067de740db8efe5d260409e615f8bd17bd
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-stt-hf:
     image: lintoai/linto-stt-hf
     tag: latest
