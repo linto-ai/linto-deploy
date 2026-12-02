@@ -56,10 +56,10 @@ linto:
     commit: 5019324601ffbfb86347f0087f353334b8a4efaf
   linto-stt-kaldi:
     image: lintoai/linto-stt-kaldi
-    tag: 2.1.1
+    tag: 2.2.0
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:fc9dce8b9fce5beca6f5eefadf0f8f6599dc99c8c154ba505164800f64891d2b
-    commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
+    digest: sha256:60d0e08d13c7694a39bcfbcee9cdff8a91ba524c2abdf13ff6350a2a8858e768
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-stt-nemo:
     image: lintoai/linto-stt-nemo
     tag: 2.2.0
