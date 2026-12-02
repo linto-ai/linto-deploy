@@ -89,10 +89,10 @@ linto:
     commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
   studio-plugins-transcriber:
     image: lintoai/studio-plugins-transcriber
-    tag: 1.5.0
+    tag: 1.6.0
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:6b819c1477746df4fc7738d793624578110141ae5b8061d535eeafa1795dce25
-    commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
+    digest: sha256:dbd018194481b8a6b650410c42c3b9be7bc69ad3d242e9381fbe14e43e9ac843
+    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
   studio-plugins-translator:
     image: lintoai/studio-plugins-translator
     tag: 1.5.0
