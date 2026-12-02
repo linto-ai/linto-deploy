@@ -48,8 +48,10 @@ linto:
     repo: https://github.com/linto-ai/linto-diarization
   linto-diarization-simple:
     image: lintoai/linto-diarization-simple
-    tag: latest
+    tag: 2.1.1
     repo: https://github.com/linto-ai/linto-diarization
+    digest: sha256:c76377ebe1b6900c74f1c9d0daf0a0cd6b1d7778bf6df32c3db8b88e91958a68
+    commit: 5019324601ffbfb86347f0087f353334b8a4efaf
   linto-stt-kaldi:
     image: lintoai/linto-stt-kaldi
     tag: 2.1.1
