@@ -38,10 +38,10 @@ linto:
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-diarization-pyannote:
     image: lintoai/linto-diarization-pyannote
-    tag: 2.3.0
+    tag: 2.3.1
     repo: https://github.com/linto-ai/linto-diarization
-    digest: sha256:1a6960e1a7a95723e19bd4bc10bf71378580991aa5f56024ba6049f82593db73
-    commit: 776a34d38730b5bc25952ccdf3de33939e9dc7f8
+    digest: sha256:65ded2b9a197968403533e3d22227e92005170b3c7cb1ee208f288181ba2e8c8
+    commit: 5019324601ffbfb86347f0087f353334b8a4efaf
   linto-diarization-nemotron:
     image: lintoai/linto-diarization-nemotron
     tag: latest
