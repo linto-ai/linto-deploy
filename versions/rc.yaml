@@ -32,10 +32,10 @@ linto:
     commit: 5d95e6c76b4f5f8df667725e42a4930abe4323e8
   linto-stt-whisper:
     image: lintoai/linto-stt-whisper
-    tag: 2.1.1
+    tag: 2.2.0
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:582655078486d077eb001555b5deb4a47d8b4d715c1a41aced356a766eb50d49
-    commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
+    digest: sha256:3db0e3b1b5bc88b68b5aa1fbb973ab06e33414b6a4b3917ced6e057688449175
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-diarization-pyannote:
     image: lintoai/linto-diarization-pyannote
     tag: 2.3.1
