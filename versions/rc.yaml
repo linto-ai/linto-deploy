@@ -74,8 +74,10 @@ linto:
     commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-stt-kaldi-recasepunc:
     image: lintoai/linto-stt-kaldi-recasepunc
-    tag: latest
+    tag: 2.2.0
     repo: https://github.com/linto-ai/linto-stt
+    digest: sha256:8e661a45863eee00c87f6f914074e0878877c0a12fdf70a5388138b193680f9c
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   kyutai-moshi-stt-server-cuda:
     image: lintoai/kyutai-moshi-stt-server-cuda
     tag: 0.1.0
