@@ -101,10 +101,10 @@ linto:
     commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
   studio-plugins-botservice:
     image: lintoai/studio-plugins-botservice
-    tag: 1.5.0
+    tag: 1.6.0
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:9c72466fc6dea892dff33ad00f9f7641c10c46177a63a50f620fbd1a3861aa10
-    commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
+    digest: sha256:9dcc8e3b527563efc21b41ff3ec426c80947c3139a98f6f5ad073dc9bfccaec5
+    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
   studio-plugins-visio-botservice:
     image: lintoai/studio-plugins-visio-botservice
     tag: latest
