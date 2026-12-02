@@ -8,10 +8,10 @@ linto:
     commit: faae7d24e4f35f123fe464da14110de83ede22b2
   studio-frontend:
     image: lintoai/studio-frontend
-    tag: 1.8.8
+    tag: 1.9.0
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:3cd19cb5fa0fb0469b0a72feca56318ac5cf89bf3b7f5929d59bf64ab027fe72
-    commit: a7083437f776865a450baa5cb9bea5e7b334794e
+    digest: sha256:987147ee99a55f3ec6f8d392f40ccfebcd957c66b54b724f4d2bf8f4a859b797
+    commit: faae7d24e4f35f123fe464da14110de83ede22b2
   studio-tasks:
     image: lintoai/studio-tasks
     tag: latest
