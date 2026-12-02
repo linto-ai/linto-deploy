@@ -83,10 +83,10 @@ linto:
     commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
   studio-plugins-scheduler:
     image: lintoai/studio-plugins-scheduler
-    tag: 1.5.0
+    tag: 1.6.0
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:93455cdc04db59a3257f9b33ef061708d33cb1405648e264620180d61f0c87b8
-    commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
+    digest: sha256:61955023064ecb368f2c87cef14556288e3653fb614bc72d15841ce66de2d7fe
+    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
   studio-plugins-transcriber:
     image: lintoai/studio-plugins-transcriber
     tag: 1.6.0
