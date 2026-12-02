@@ -39,7 +39,7 @@ linto:
   linto-transcription-service:
     image: lintoai/linto-transcription-service
     tag: latest-unstable
-    repo: https://github.com/linto-ai/linto-stt
+    repo: https://github.com/linto-ai/linto-transcription-service
     digest: sha256:d884af5f0f89a6b14abf4d4fe9af83e5aa7b80529a4c138183685c21aa529ad5
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
   linto-stt-whisper:

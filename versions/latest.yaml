@@ -37,7 +37,7 @@ linto:
   linto-transcription-service:
     image: lintoai/linto-transcription-service
     tag: latest
-    repo: https://github.com/linto-ai/linto-stt
+    repo: https://github.com/linto-ai/linto-transcription-service
     digest: sha256:2c2670d4e58fbcaa9f6baf2437b4f3a62ff25e54e04c1b26279045a1a391d800
     commit: 4be9d96983452a8b556da81c22885cda7216997b
   linto-stt-whisper:
@@ -52,6 +52,14 @@ linto:
     repo: https://github.com/linto-ai/linto-diarization
     digest: sha256:1a6960e1a7a95723e19bd4bc10bf71378580991aa5f56024ba6049f82593db73
     commit: 776a34d38730b5bc25952ccdf3de33939e9dc7f8
+  linto-diarization-nemotron:
+    image: lintoai/linto-diarization-nemotron
+    tag: latest
+    repo: https://github.com/linto-ai/linto-diarization
+  linto-diarization-simple:
+    image: lintoai/linto-diarization-simple
+    tag: latest
+    repo: https://github.com/linto-ai/linto-diarization
   linto-stt-kaldi:
     image: lintoai/linto-stt-kaldi
     tag: latest
@@ -64,6 +72,14 @@ linto:
     repo: https://github.com/linto-ai/linto-stt
     digest: sha256:67e5750e4a99a8b9ddb562623d35e16e8850e65e526e89d5e615c7c5f43940dc
     commit: 5d94f22ac9f5367177771de8209217b3714d7a7f
+  linto-stt-hf:
+    image: lintoai/linto-stt-hf
+    tag: latest
+    repo: https://github.com/linto-ai/linto-stt
+  linto-stt-kaldi-recasepunc:
+    image: lintoai/linto-stt-kaldi-recasepunc
+    tag: latest
+    repo: https://github.com/linto-ai/linto-stt
   kyutai-moshi-stt-server-cuda:
     image: lintoai/kyutai-moshi-stt-server-cuda
     tag: latest
