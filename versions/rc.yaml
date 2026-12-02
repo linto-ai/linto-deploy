@@ -71,10 +71,10 @@ linto:
     commit: bf155926ecd8b8ade48ace5bbf7288aaaea2eab5
   studio-plugins-migration:
     image: lintoai/studio-plugins-migration
-    tag: 1.5.0
+    tag: 1.6.0
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:9c7136ea7415e872e404b8f924f90137fc45c10cf509e3f5f13b279f5a92cc15
-    commit: 366f549a6c3f56b9e76cc636876d296e6f080a0a
+    digest: sha256:c7f5ade81bebc37f30aaf788aa6d2e7df27b692e464ba5bacf44cd85fce1f42c
+    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
   studio-plugins-sessionapi:
     image: lintoai/studio-plugins-sessionapi
     tag: 1.6.0
