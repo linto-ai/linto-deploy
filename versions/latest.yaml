@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-11-30T18:27:14.970253+00:00
+# Last updated: 2026-12-02T01:18:51.301056+00:00
 
 platform_version: latest
 linto:
@@ -32,8 +32,8 @@ linto:
     image: lintoai/linto-api-gateway
     tag: latest
     repo: https://github.com/linto-ai/linto-api-gateway
-    digest: sha256:04b39c8320aadd3b7e819afd03a8427121ee98d6d5c3671331c73ec5a780f1d6
-    commit: c6514dfad95cef23d59534da959fa52373084741
+    digest: sha256:3de6de201eaba3a810781f90fca3b2ae57f0c85517837ad2ff8c23d027468616
+    commit: 9be4860932a656f00ad63a8f5c3291928a9292d6
   linto-transcription-service:
     image: lintoai/linto-transcription-service
     tag: latest
@@ -132,7 +132,7 @@ databases:
   stt-redis:
     image: redis/redis-stack-server
     tag: latest
-    digest: sha256:39adcbb083b240642cd5738a75c4959c0393ef2a40fa545f2e1c7b55798eeda4
+    digest: sha256:75cb09fe427163df4ba306b8d9668ac6af75555d88e3145171bb0324a57b00c1
   live-postgres:
     image: postgres
     tag: 15-alpine

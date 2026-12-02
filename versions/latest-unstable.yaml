@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-11-30T18:27:20.561153+00:00
+# Last updated: 2026-12-02T01:19:01.550483+00:00
 
 platform_version: latest-unstable
 linto:
@@ -16,24 +16,26 @@ linto:
     image: lintoai/studio-api
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:463e81c06c52c86187f7b4e6cdc0bd7d988ecf36bbc6a7120fd224f33827377b
+    digest: sha256:c62774cc2a21c874f61f01f1612f49d78a2c8b394d9770f9a5077d01945f31a7
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
   studio-frontend:
     image: lintoai/studio-frontend
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:df589b50cce08c57bd4802b3e0bae536e8be36879164f88f53e43ddb3a73f767
+    digest: sha256:987147ee99a55f3ec6f8d392f40ccfebcd957c66b54b724f4d2bf8f4a859b797
     commit: a7083437f776865a450baa5cb9bea5e7b334794e
   studio-tasks:
     image: lintoai/studio-tasks
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
+    digest: sha256:a0a8ab159ee42b93aab87f093bd7e2264c5332a7c62faa0f75990e9c128f9a5e
+    commit: a7083437f776865a450baa5cb9bea5e7b334794e
   linto-api-gateway:
     image: lintoai/linto-api-gateway
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-api-gateway
     digest: sha256:c4c55a04ca7cdbd3394d91ae93e56313f2fb24894a9905a176146ac013e027d4
-    commit: c6514dfad95cef23d59534da959fa52373084741
+    commit: 2218f13ceb13a229decb7e59c491170e8153a17e
   linto-transcription-service:
     image: lintoai/linto-transcription-service
     tag: latest-unstable
