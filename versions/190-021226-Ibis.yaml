@@ -4,8 +4,8 @@ linto:
     image: lintoai/studio-api
     tag: 1.9.0
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:2bb517ae11afd0e8d62e48789fa8a67c7406723730ad50063c65793923c2a98d
-    commit: faae7d24e4f35f123fe464da14110de83ede22b2
+    digest: sha256:06b3251b953dbfd05d9294d534a5d843983d3aba5352620f819e619059f278b9
+    commit: 5639cb779271863b3ace64d716df8ab7cafaa7e0
   studio-api-saas:
     image: lintoai/studio-api-saas
     tag: 1.9.0
@@ -16,8 +16,8 @@ linto:
     image: lintoai/studio-frontend
     tag: 1.9.0
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:0357dfa9b58a3248f5ac573e7ebe6e4c01da638c4d6cd9d54d46e03a220c2f2c
-    commit: 21d6f2f992c18abe21d3fdf6e6881c3ad53ab5c9
+    digest: sha256:70ea778d2486d9088e5d28c4123a1e223eac9745f961ed02dbea68dd6f34401c
+    commit: 21588dbf53d4e3350a264f4ebe1427311a55fa8d
   studio-tasks:
     image: lintoai/studio-tasks
     tag: 1.9.0
@@ -146,7 +146,7 @@ linto:
 databases:
   studio-mongo:
     image: mongo
-    tag: '9.0'
+    tag: "9.0"
     digest: sha256:dc28ed5a9d0fc616903c3f463bb1e53b92b49f441721b91926e87d90bf957ce8
   stt-mongo:
     image: mongo
@@ -162,7 +162,7 @@ databases:
     digest: sha256:f6498f214984ab10ad90d839204a19effa2ad3aff15fbacd12e43cd8b527c5e5
   live-mosquitto:
     image: eclipse-mosquitto
-    tag: '2'
+    tag: "2"
     digest: sha256:8fb8eacf4054ce5f8c0c38d52e480d34c47b73ce9b36267361e7e39aba7d599c
   llm-postgres:
     image: postgres
