@@ -4,8 +4,8 @@ linto:
     image: lintoai/studio-api
     tag: 1.9.0
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:2bb517ae11afd0e8d62e48789fa8a67c7406723730ad50063c65793923c2a98d
-    commit: faae7d24e4f35f123fe464da14110de83ede22b2
+    digest: sha256:06b3251b953dbfd05d9294d534a5d843983d3aba5352620f819e619059f278b9
+    commit: 5639cb779271863b3ace64d716df8ab7cafaa7e0
   studio-frontend:
     image: lintoai/studio-frontend
     tag: 1.9.0
