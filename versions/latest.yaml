@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-12-03T06:19:20.979671+00:00
+# Last updated: 2026-12-04T14:21:37.954656+00:00
 
 platform_version: latest
 linto:
@@ -16,14 +16,14 @@ linto:
     image: lintoai/studio-api
     tag: latest
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:2bb517ae11afd0e8d62e48789fa8a67c7406723730ad50063c65793923c2a98d
-    commit: faae7d24e4f35f123fe464da14110de83ede22b2
+    digest: sha256:06b3251b953dbfd05d9294d534a5d843983d3aba5352620f819e619059f278b9
+    commit: 5639cb779271863b3ace64d716df8ab7cafaa7e0
   studio-frontend:
     image: lintoai/studio-frontend
     tag: latest
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:0357dfa9b58a3248f5ac573e7ebe6e4c01da638c4d6cd9d54d46e03a220c2f2c
-    commit: 21d6f2f992c18abe21d3fdf6e6881c3ad53ab5c9
+    digest: sha256:70ea778d2486d9088e5d28c4123a1e223eac9745f961ed02dbea68dd6f34401c
+    commit: 21588dbf53d4e3350a264f4ebe1427311a55fa8d
   studio-tasks:
     image: lintoai/studio-tasks
     tag: latest
