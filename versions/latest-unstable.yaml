@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-12-06T15:17:28.642240+00:00
+# Last updated: 2026-12-07T18:32:53.929842+00:00
 
 platform_version: latest-unstable
 linto:
@@ -110,7 +110,7 @@ linto:
     image: lintoai/studio-plugins-transcriber
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:e35dae9998de5f871e5624e553b1388694eb2841185ab885fb303f9b4b68bcc3
+    digest: sha256:fe13e2007cdba2f79142f3db8db520612f9375abaa098a3d0f274fa9229398e2
     commit: <rate-limited>
   studio-plugins-translator:
     image: lintoai/studio-plugins-translator
