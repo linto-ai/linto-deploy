@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-12-08T17:42:57.119924+00:00
+# Last updated: 2026-12-09T20:00:06.268740+00:00
 
 platform_version: latest
 linto:
@@ -152,7 +152,7 @@ databases:
   studio-mongo:
     image: mongo
     tag: '9.0'
-    digest: sha256:0c0ec178e3a3af9a3ba1d4364102eb8473e5498d9b1e54c2b458a3d1585834df
+    digest: sha256:d1abe5d5fdd87e8f4b69dc66cc7f969d56dc723de91cb17bb5a56ab428f06dd8
   stt-mongo:
     image: mongo
     tag: 6.0.2
