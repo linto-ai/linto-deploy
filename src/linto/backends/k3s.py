@@ -301,9 +301,9 @@ def ensure_cluster_issuer(acme_email: str, kubeconfig: dict | None = None) -> bo
 
 
 def ensure_gpu_workers_recreate(namespace: str, kubeconfig: dict | None = None) -> list[str]:
-    """Switch GPU Deployments still in RollingUpdate to Recreate, before helm upgrade.
+    """Switch GPU and translator Deployments still in RollingUpdate to Recreate, before helm upgrade.
 
-    The charts render Recreate for every GPU Deployment, but server-side apply cannot
+    The charts render Recreate for every GPU Deployment and translator, but server-side apply cannot
     change an existing RollingUpdate one: its defaulted rollingUpdate field is not owned
     by helm and the API refuses Recreate next to it. The pod template is not touched,
     so no pod restarts. Returns the patched Deployment names.
@@ -318,14 +318,16 @@ def ensure_gpu_workers_recreate(namespace: str, kubeconfig: dict | None = None) 
             if (spec.get("strategy") or {}).get("type") == "Recreate":
                 continue
             containers = spec["template"]["spec"].get("containers", [])
-            if not any(((c.get("resources") or {}).get("limits") or {}).get("nvidia.com/gpu") for c in containers):
+            gpu = any(((c.get("resources") or {}).get("limits") or {}).get("nvidia.com/gpu") for c in containers)
+            labels = deployment["metadata"].get("labels") or {}
+            if not gpu and labels.get("app.kubernetes.io/component") != "translator":
                 continue
             name = deployment["metadata"]["name"]
             patch = json.dumps({"spec": {"strategy": {"type": "Recreate", "rollingUpdate": None}}})
             if run_cmd(["kubectl", "patch", "deploy", name, "-n", namespace, "--type", "merge", "-p", patch],
                        check=False).returncode == 0:
                 patched.append(name)
-                console.print(f"[cyan]{name}: strategy set to Recreate (GPU worker)[/cyan]")
+                console.print(f"[cyan]{name}: strategy set to Recreate[/cyan]")
     return patched
 
 
@@ -1543,8 +1545,8 @@ def generate_live_values(profile: ProfileConfig) -> dict[str, Any]:
         },
         "translator": {
             "enabled": profile.translator_enabled,
-            "replicas": 1,
             "image": image_values(profile, "studio-plugins-translator"),
+            "instances": {name: {"env": env} for name, env in profile.translator_instances.items()},
             "env": {
                 "TRANSLATOR_NAME": profile.translator_name or "gemma",
                 "TRANSLATION_PROVIDER": profile.translator_provider or "translategemma",

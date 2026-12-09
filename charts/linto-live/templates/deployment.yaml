@@ -320,39 +320,54 @@ spec:
           resources:
             {{- toYaml .Values.broker.resources | nindent 12 }}
 {{- end }}
----
 {{- if .Values.translator.enabled }}
+{{- range $name, $instance := .Values.translator.instances | default (dict "" (dict)) }}
+{{- if and $name (not (regexMatch "^[a-z0-9]([-a-z0-9]{0,50}[a-z0-9])?$" $name)) }}
+{{- fail (printf "translator.instances: %q is not a DNS label of at most 52 characters" $name) }}
+{{- end }}
+{{- $component := ternary (printf "translator-%s" $name) "translator" (ne $name "") }}
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: {{ include "linto-live.fullname" . }}-translator
+  name: {{ include "linto-live.fullname" $ }}-{{ $component }}
   labels:
-    {{- include "linto-live.labels" . | nindent 4 }}
-    app.kubernetes.io/component: translator
+    {{- include "linto-live.labels" $ | nindent 4 }}
+    app.kubernetes.io/component: {{ $component }}
 spec:
   revisionHistoryLimit: 5
-  replicas: {{ .Values.translator.replicas }}
+  replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
-      {{- include "linto-live.selectorLabels" . | nindent 6 }}
-      app.kubernetes.io/component: translator
+      {{- include "linto-live.selectorLabels" $ | nindent 6 }}
+      app.kubernetes.io/component: {{ $component }}
   template:
     metadata:
       annotations:
-        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") $ | sha256sum }}
       labels:
-        {{- include "linto-live.selectorLabels" . | nindent 8 }}
-        app.kubernetes.io/component: translator
+        {{- include "linto-live.selectorLabels" $ | nindent 8 }}
+        app.kubernetes.io/component: {{ $component }}
     spec:
       containers:
         - name: translator
-          image: "{{ .Values.translator.image.repository }}:{{ .Values.translator.image.tag | default (include "linto-live.imageTag" .) }}"
-          imagePullPolicy: {{ include "linto-live.imagePullPolicy" (dict "tag" .Values.translator.image.tag "ctx" .) }}
+          image: "{{ $.Values.translator.image.repository }}:{{ $.Values.translator.image.tag | default (include "linto-live.imageTag" $) }}"
+          imagePullPolicy: {{ include "linto-live.imagePullPolicy" (dict "tag" $.Values.translator.image.tag "ctx" $) }}
           envFrom:
             - configMapRef:
-                name: {{ include "linto-live.fullname" . }}-translator-config
+                name: {{ include "linto-live.fullname" $ }}-translator-config
+          {{- if $name }}
+          env:
+            {{- range $k, $v := merge (dict "TRANSLATOR_NAME" $name) (dig "env" (dict) ($instance | default (dict))) }}
+            - name: {{ $k }}
+              value: {{ $v | quote }}
+            {{- end }}
+          {{- end }}
           resources:
-            {{- toYaml .Values.translator.resources | nindent 12 }}
+            {{- toYaml $.Values.translator.resources | nindent 12 }}
+{{- end }}
 {{- end }}
 ---
 {{- if .Values.botService.enabled }}

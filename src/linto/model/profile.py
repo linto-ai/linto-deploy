@@ -181,6 +181,8 @@ class ProfileConfig(BaseModel):
     # reading speed and hold finals until the display catches up. Combine with
     # translator_tail_live_ms > 0 for the low-latency tail mode.
     translator_banner_cps: int = Field(default=0)
+    # One translator Deployment per instance: name (DNS label, 52 chars max) -> env overriding the common one.
+    translator_instances: dict[str, dict[str, str]] = Field(default_factory=dict)
 
     # vLLM GPU inference servers (linto-vllm chart; e.g. the BM-hosted Voxtral/TranslateGemma)
     vllm_instances: list[VllmInstance] = Field(default_factory=list)
@@ -350,6 +352,18 @@ class ProfileConfig(BaseModel):
         if v is not None and len(v) < 8:
             msg = "Password must be at least 8 characters"
             raise ValueError(msg)
+        return v
+
+    @field_validator("translator_instances")
+    @classmethod
+    def validate_translator_instances(cls, v: dict[str, dict[str, str]]) -> dict[str, dict[str, str]]:
+        """Validate translator instance names: translator-<name> must fit a 63-character label value."""
+        import re
+
+        for name in v:
+            if not re.fullmatch(r"[a-z0-9]([-a-z0-9]{0,50}[a-z0-9])?", name):
+                msg = f"Translator instance name {name!r} must be a DNS label of at most 52 characters"
+                raise ValueError(msg)
         return v
 
     @model_validator(mode="after")
