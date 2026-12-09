@@ -263,9 +263,39 @@ secret pattern (none is introduced for BotService).
 
 The Python translator is configured from `values.translator.env`.
 
+`values.translator.instances` (profile field `translator_instances`) deploys several
+translators, one Deployment per instance with one replica, e.g. two TranslateGemma
+servers side by side:
+
+```yaml
+translator:
+  instances:
+    gemma-a:
+      env: {TRANSLATOR_TYPE: gemma, TRANSLATEGEMMA_ENDPOINT: "http://vllm-a:8000"}
+    gemma-b:
+      env: {TRANSLATOR_TYPE: gemma, TRANSLATEGEMMA_ENDPOINT: "http://vllm-b:8000"}
+```
+
+The key is a DNS label of at most 52 characters (the chart labels the instance
+`translator-<key>`, and a label value is limited to 63 characters). It becomes the
+instance `TRANSLATOR_NAME`; its `env` is set on the container and overrides
+`values.translator.env`. Without `instances`, a single
+translator is deployed under `TRANSLATOR_NAME`. Translators always use the `Recreate`
+strategy: two processes under the same name translate everything twice. `linto apply`
+switches an existing translator to `Recreate` before upgrading; before a plain
+`helm upgrade`, patch it (server-side apply refuses the change otherwise):
+
+```bash
+kubectl -n <namespace> patch deploy <release>-translator --type merge \
+  -p '{"spec":{"strategy":{"type":"Recreate","rollingUpdate":null}}}'
+```
+
 | Variable | Default (chart) | Role |
 |---|---|---|
-| `TRANSLATOR_NAME` | `gemma` | Translator registration name |
+| `TRANSLATOR_NAME` | `gemma` | Translator registration name (the instance key when `instances` is set) |
+| `TRANSLATOR_TYPE` | _(the name)_ | Group of interchangeable instances |
+| `TRANSLATOR_LANGUAGES` | _(the 24 EU languages)_ | Comma-separated target languages announced by the instance |
+| `TRANSLATOR_CAPACITY` | _(unset)_ | Positive integer: declared weight of the instance, in (channel, target language) pairs |
 | `TRANSLATION_PROVIDER` | `translategemma` | Backend provider |
 | `TRANSLATEGEMMA_ENDPOINT` | _(empty)_ | TranslateGemma endpoint |
 | `TRANSLATEGEMMA_MODEL` | `Infomaniak-AI/vllm-translategemma-4b-it` | Model id |
