@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-12-21T14:20:19.361635+00:00
+# Last updated: 2026-12-22T13:32:15.005072+00:00
 
 platform_version: latest-unstable
 linto:
@@ -16,13 +16,13 @@ linto:
     image: lintoai/studio-api
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:16c06df95919f55fed88a48ba44cf7591ed9146f92b3cf080059b51d65ba5602
+    digest: sha256:5e3180108716843f2fae33368765357eecb05510b835e3dee925188ae4b8098f
     commit: 5639cb779271863b3ace64d716df8ab7cafaa7e0
   studio-frontend:
     image: lintoai/studio-frontend
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:bad35bf9e3453e6b4df40fad5f084493a48b1ecfb61fde55f5a8c329e6b84782
+    digest: sha256:38b0b0c4be701346375d9cb4bd69665c13e60bdf20d6bd9ceab1eea8f7ea2e99
     commit: 5639cb779271863b3ace64d716df8ab7cafaa7e0
   studio-tasks:
     image: lintoai/studio-tasks
@@ -93,43 +93,43 @@ linto:
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
     digest: sha256:201ca1a3b408530c977e32004a320a644ed88dc93903e8db827f84218a9a0538
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    commit: 4aadb53a6554e6bd5d06b23bff57893b3aae40b4
   studio-plugins-sessionapi:
     image: lintoai/studio-plugins-sessionapi
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
     digest: sha256:a010278fc2882df844cbf92a7ab9fc73c65df8767d1f4d9a32af16daae106af1
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    commit: 4aadb53a6554e6bd5d06b23bff57893b3aae40b4
   studio-plugins-scheduler:
     image: lintoai/studio-plugins-scheduler
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:594cd044e650177a3828df08312c2a50ba3f3697e56bd81e11b85692ef97170f
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:04c1ba965e9b4d6fe8e3891dacfc8f7103677ae27cc4766db1d3c5b24a8e0328
+    commit: 4aadb53a6554e6bd5d06b23bff57893b3aae40b4
   studio-plugins-transcriber:
     image: lintoai/studio-plugins-transcriber
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:30bde969ba87c1be5cba7c007f58af4acfe41d848b4b297e297482f43e081620
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:44a3e500d16fff89ea902001c03af67e4c655be425f014293ed86484596a6566
+    commit: 4aadb53a6554e6bd5d06b23bff57893b3aae40b4
   studio-plugins-translator:
     image: lintoai/studio-plugins-translator
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
     digest: sha256:71e1358bfff24c70f834c32e4a4937fbf397fcc7ea04e6cbaae403e72f47973e
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    commit: 4aadb53a6554e6bd5d06b23bff57893b3aae40b4
   studio-plugins-botservice:
     image: lintoai/studio-plugins-botservice
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
     digest: sha256:c35f447a511fbf1df5dc52c0a30bda265abf9d6d855a068957f121bc58f7104f
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    commit: 4aadb53a6554e6bd5d06b23bff57893b3aae40b4
   studio-plugins-visio-botservice:
     image: lintoai/studio-plugins-visio-botservice
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-studio-plugins
     digest: sha256:aa6b4a8828a595c769d3914ce4d291f7f170c4f390accbfe1f8abc652bc61e86
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    commit: 4aadb53a6554e6bd5d06b23bff57893b3aae40b4
 databases:
   studio-mongo:
     image: mongo

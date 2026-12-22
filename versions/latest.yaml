@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-12-21T14:20:13.622922+00:00
+# Last updated: 2026-12-22T13:32:08.460761+00:00
 
 platform_version: latest
 linto:
@@ -110,44 +110,44 @@ linto:
     image: lintoai/studio-plugins-migration
     tag: latest
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:c7f5ade81bebc37f30aaf788aa6d2e7df27b692e464ba5bacf44cd85fce1f42c
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:201ca1a3b408530c977e32004a320a644ed88dc93903e8db827f84218a9a0538
+    commit: af401ea49bc8d577346d8a445f9779d768db5b63
   studio-plugins-sessionapi:
     image: lintoai/studio-plugins-sessionapi
     tag: latest
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:bdff90170e7e72a5b91aac2ea3ad7098336a122fc72bca269b552250a32ac7fe
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:a010278fc2882df844cbf92a7ab9fc73c65df8767d1f4d9a32af16daae106af1
+    commit: af401ea49bc8d577346d8a445f9779d768db5b63
   studio-plugins-scheduler:
     image: lintoai/studio-plugins-scheduler
     tag: latest
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:61955023064ecb368f2c87cef14556288e3653fb614bc72d15841ce66de2d7fe
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:04c1ba965e9b4d6fe8e3891dacfc8f7103677ae27cc4766db1d3c5b24a8e0328
+    commit: af401ea49bc8d577346d8a445f9779d768db5b63
   studio-plugins-transcriber:
     image: lintoai/studio-plugins-transcriber
     tag: latest
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:dbd018194481b8a6b650410c42c3b9be7bc69ad3d242e9381fbe14e43e9ac843
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:44a3e500d16fff89ea902001c03af67e4c655be425f014293ed86484596a6566
+    commit: af401ea49bc8d577346d8a445f9779d768db5b63
   studio-plugins-translator:
     image: lintoai/studio-plugins-translator
     tag: latest
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:0dd56e47eac0d49a3b07c962be40b24b588dd87ccc8dbc64a6e04ece5219ccbe
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:71e1358bfff24c70f834c32e4a4937fbf397fcc7ea04e6cbaae403e72f47973e
+    commit: af401ea49bc8d577346d8a445f9779d768db5b63
   studio-plugins-botservice:
     image: lintoai/studio-plugins-botservice
     tag: latest
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:9dcc8e3b527563efc21b41ff3ec426c80947c3139a98f6f5ad073dc9bfccaec5
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:c35f447a511fbf1df5dc52c0a30bda265abf9d6d855a068957f121bc58f7104f
+    commit: af401ea49bc8d577346d8a445f9779d768db5b63
   studio-plugins-visio-botservice:
     image: lintoai/studio-plugins-visio-botservice
     tag: latest
     repo: https://github.com/linto-ai/linto-studio-plugins
-    digest: sha256:688b6677eea10b4cb8727c15b4869dde7b640c2e6c0061dc97df0bb21c4c3d7b
-    commit: 5fbdf432b321a8c2112dd77b267cf0313a8cd456
+    digest: sha256:aa6b4a8828a595c769d3914ce4d291f7f170c4f390accbfe1f8abc652bc61e86
+    commit: af401ea49bc8d577346d8a445f9779d768db5b63
 databases:
   studio-mongo:
     image: mongo
