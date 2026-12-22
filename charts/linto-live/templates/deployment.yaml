@@ -332,6 +332,8 @@ metadata:
 spec:
   revisionHistoryLimit: 5
   replicas: {{ .Values.translator.replicas }}
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       {{- include "linto-live.selectorLabels" . | nindent 6 }}
