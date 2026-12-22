@@ -1,10 +1,16 @@
-platform_version: 191-221226-Junco.yaml
+platform_version: 191-221226-Junco
 linto:
   studio-api:
     image: lintoai/studio-api
     tag: 1.9.1
     repo: https://github.com/linto-ai/linto-studio
     digest: sha256:5e3180108716843f2fae33368765357eecb05510b835e3dee925188ae4b8098f
+    commit: 6c567b6f4f8f3db440889d5d22b9722503716119
+  studio-api-saas:
+    image: lintoai/studio-api-saas
+    tag: 1.9.1
+    repo: https://github.com/linto-ai/linto-studio
+    digest: sha256:b13c4516df1cf6d8f4d0f89553317646c1f8aa432c6a0e19bb70d4fe78da4072
     commit: 6c567b6f4f8f3db440889d5d22b9722503716119
   studio-frontend:
     image: lintoai/studio-frontend
@@ -44,9 +50,9 @@ linto:
     commit: 5019324601ffbfb86347f0087f353334b8a4efaf
   linto-diarization-nemotron:
     image: lintoai/linto-diarization-nemotron
-    tag: 1.1.0
+    tag: 1.1.0-compiled
     repo: https://github.com/linto-ai/linto-diarization
-    digest: sha256:3713a2f8fff202856dc274f0823bdc38951090aba98ab28122891bd273aa0b74
+    digest: sha256:1ac57dd05927fdf48e32ad9c66e7b7dbd52c0011cf6c04cdc16d7d6e4aa42c19
     commit: 5019324601ffbfb86347f0087f353334b8a4efaf
   linto-diarization-simple:
     image: lintoai/linto-diarization-simple
