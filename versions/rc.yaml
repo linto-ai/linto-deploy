@@ -2,10 +2,10 @@ platform_version: RC-2026.02.03-rc1
 linto:
   studio-api:
     image: lintoai/studio-api
-    tag: 1.9.0
+    tag: 1.9.1
     repo: https://github.com/linto-ai/linto-studio
-    digest: sha256:06b3251b953dbfd05d9294d534a5d843983d3aba5352620f819e619059f278b9
-    commit: 5639cb779271863b3ace64d716df8ab7cafaa7e0
+    digest: sha256:5e3180108716843f2fae33368765357eecb05510b835e3dee925188ae4b8098f
+    commit: 6c567b6f4f8f3db440889d5d22b9722503716119
   studio-frontend:
     image: lintoai/studio-frontend
     tag: 1.9.0
