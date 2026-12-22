@@ -80,7 +80,8 @@ spec:
               port: http
             initialDelaySeconds: 10
             periodSeconds: 10
-            failureThreshold: 30
+            # Boot = weights + torch.compile + KV profiling: over 5 min on an A4000.
+            failureThreshold: {{ $instance.startupFailureThreshold | default 180 }}
           livenessProbe:
             httpGet:
               path: /health
