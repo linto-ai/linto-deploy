@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-12-23T13:09:32.390760+00:00
+# Last updated: 2026-12-24T13:18:04.447112+00:00
 
 platform_version: latest-unstable
 linto:
@@ -46,8 +46,8 @@ linto:
     image: lintoai/linto-stt-whisper
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:3db0e3b1b5bc88b68b5aa1fbb973ab06e33414b6a4b3917ced6e057688449175
-    commit: 157dd9f80ff247286c33f758c51e841dd5108750
+    digest: sha256:a2452b23852a37554d35265e484021152db1850fba241201109bcc49e1334d4f
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-diarization-pyannote:
     image: lintoai/linto-diarization-pyannote
     tag: latest-unstable
@@ -64,14 +64,14 @@ linto:
     image: lintoai/linto-stt-kaldi
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:60d0e08d13c7694a39bcfbcee9cdff8a91ba524c2abdf13ff6350a2a8858e768
-    commit: 157dd9f80ff247286c33f758c51e841dd5108750
+    digest: sha256:a531424e50123f7b565fc6ce840a9b66290d874e7c67c1ff6924b6c48abd0d88
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   linto-stt-nemo:
     image: lintoai/linto-stt-nemo
     tag: latest-unstable
     repo: https://github.com/linto-ai/linto-stt
-    digest: sha256:9456c34ebf2df4d5762b4a30a1d186067de740db8efe5d260409e615f8bd17bd
-    commit: 157dd9f80ff247286c33f758c51e841dd5108750
+    digest: sha256:f861c62df907e8fc6204e25ca14f4b286255c0f436e06fd808d1ff6b56a58368
+    commit: a8f5b3f95d2fbd9eaa557ec2103d9595ab67cb3c
   kyutai-moshi-stt-server-cuda:
     image: lintoai/kyutai-moshi-stt-server-cuda
     tag: latest-unstable
