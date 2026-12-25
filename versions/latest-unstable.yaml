@@ -8,7 +8,7 @@
 #   - platform.YYYY.MM.yaml: Stable releases
 #
 # DO NOT EDIT MANUALLY - This file is auto-generated
-# Last updated: 2026-12-24T13:18:04.447112+00:00
+# Last updated: 2026-12-25T13:07:02.265042+00:00
 
 platform_version: latest-unstable
 linto:
